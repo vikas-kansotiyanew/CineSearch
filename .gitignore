@@ -1,0 +1,20 @@
+# Ignore the Firebase service account JSON file
+open-soft-auth-firebase-adminsdk-8hqtk-c85eea30e4.json
+
+# Ignore all .env files (useful for storing sensitive keys, passwords, etc.)
+*.env
+
+# Ignore node_modules directory (common for Node.js projects)
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore build or dist folders
+dist/
+build/
+
+# Ignore any temporary files or IDE-specific folders
+.vscode/
+.idea/
+.DS_Store
